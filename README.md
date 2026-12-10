@@ -1,4 +1,4 @@
-# Hi there, I'm Riku Mitani (三谷 陸人) 👋
+# Hi there, I'm Rikuto Mitani (三谷 陸人) 👋
 
 Undergraduate Student in Systems Engineering at **Wakayama University** (Katada Lab) / Indie Game & XR Developer at **MItani.Lab**.
 
@@ -47,9 +47,3 @@ Undergraduate Student in Systems Engineering at **Wakayama University** (Katada 
 * **💬 Narikiri LLM**
   * Qwen3-8BをベースにQLoRAファインチューニングを行い、個人の対話スタイルや文脈を再現するローカルLLMプロジェクト。
 
----
-
-### 📊 GitHub Stats
-
-![Riku's GitHub stats](https://github-readme-stats.vercel.app/api?username=Riku-1229&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Riku-1229&layout=compact&theme=tokyonight)
