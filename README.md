@@ -1,15 +1,15 @@
 # Hi there, I'm Rikuto Mitani (三谷 陸人) 👋
 
-Undergraduate Student in Systems Engineering at **Wakayama University** (Katada Lab) / Indie Game & XR Developer at **MItani.Lab**.
+Undergraduate Student in Systems Engineering at Wakayama University / Indie Game & XR Developer at MItani.Lab.
 
-次世代のXRデバイス・認知技術・新しいユーザー体験（UX）のR&Dエンジニアを目指し、**「LLMを用いたリアルタイム音声対話システム」**の研究と、**「脳波（BCI）× XR」「ゲーム制作」**の個人開発を行っています。
+次世代のXRデバイス・認知技術・新しいユーザー体験（UX）のR&Dエンジニアを目指し、「LLMを用いたリアルタイム音声対話システム」の研究と、「脳波（BCI）× XR」「ゲーム制作」の個人開発を行っています。
 
 ---
 
 ### 🔬 Research Interests
-* **Spoken Dialogue Systems & NLP**: LLMを用いた音声対話システムにおける先取り応答生成のタイミング最適化（発話充足度推定・ターンテイキング予測）
-* **Brain-Computer Interface (BCI) & XR**: OpenBCIを用いたリアルタイム脳波解析とMR空間・ジェネレーティブアートへのフィードバック制御
-* **Cross Reality (XR) & Human-Computer Interaction**: 身体性や認知状態を拡張するインタラクティブ体験の設計
+* Spoken Dialogue Systems & NLP: LLMを用いた音声対話システムにおける先取り応答生成のタイミング最適化（発話充足度推定・ターンテイキング予測）
+* Brain-Computer Interface (BCI) & XR: OpenBCIを用いたリアルタイム脳波解析とMR空間・ジェネレーティブアートへのフィードバック制御
+* Cross Reality (XR) & Human-Computer Interaction: 身体性や認知状態を拡張するインタラクティブ体験の設計
 
 ---
 
